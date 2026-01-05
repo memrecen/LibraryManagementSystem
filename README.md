@@ -1,4 +1,5 @@
 📚 Library Management System
+-------------------------------------------------------------------------------------
 This project is a comprehensive library management automation developed using NetBeans IDE as part of the Visual Programming course. Built with the Java Swing library to provide a rich user interface, the application utilizes an SQLite database for backend data management.
 -------------------------------------------------------------------------------------
 🛠️ Technical Specifications
@@ -57,5 +58,6 @@ Database: SQLite (via JDBC Driver).
 4. Right-click Main.java and select Run to launch the application.
 
 -------------------------------------------------------------------------------------
+
 
 Developed by Muhammed Emre Cengiz (mec)
